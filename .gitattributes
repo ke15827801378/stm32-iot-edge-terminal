@@ -1,0 +1,5 @@
+# 换行统一：仓库内存 LF，检出时按平台转换，避免以后每次改文件都出现"整文件 diff"
+* text=auto
+
+# cmd 批处理必须 CRLF，否则某些系统上解析会出问题
+*.bat text eol=crlf
